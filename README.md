@@ -408,3 +408,4 @@
       <div class="container">
         <h2 class="section-title">Quickstart</h2>
         <div class="code-panel">
+          <div class="code-header">train_adapter.py</div>
